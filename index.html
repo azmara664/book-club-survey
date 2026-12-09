@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <header>
+      <h1 id="title">Book Club Survey</h1>
+      <p id="description">
+        Tell us about your reading habits and help us choose the next book for
+        our club.
+      </p>
+    </header>
+
+    <form id="survey-form" method="POST" action="https://survey.freecodecamp.org">
+      <label id="name-label" for="name">Name:</label>
+      <input
+        type="text"
+        id="name"
+        name="name"
+        placeholder="Enter your name"
+        required
+      />
+
+      <label id="email-label" for="email">Email:</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Enter your email"
+        required
+      />
+
+      <label id="number-label" for="number">Age:</label>
+      <input
+        type="number"
+        id="number"
+        name="age"
+        min="10"
+        max="100"
+        placeholder="Enter your age"
+      />
+
+      <label for="dropdown">Favorite genre:</label>
+      <select id="dropdown" name="genre">
+        <option value="">Select a genre</option>
+        <option value="fiction">Fiction</option>
+        <option value="mystery">Mystery</option>
+        <option value="science">Science</option>
+      </select>
+
+      <fieldset>
+        <legend>Do you read every week?</legend>
+        <input type="radio" id="yes" name="weekly" value="yes" />
+        <label for="yes">Yes</label>
+        <input type="radio" id="no" name="weekly" value="no" />
+        <label for="no">No</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>What do you like most? (Check all that apply)</legend>
+        <input type="checkbox" id="challenges" name="like" value="challenges" />
+        <label for="challenges">Challenges</label>
+        <input type="checkbox" id="projects" name="like" value="projects" />
+        <label for="projects">Projects</label>
+        <input type="checkbox" id="community" name="like" value="community" />
+        <label for="community">Community</label>
+      </fieldset>
+
+      <label for="comments">Any comments or suggestions?</label>
+      <textarea
+        id="comments"
+        name="comments"
+        rows="4"
+        cols="30"
+        placeholder="Enter your comments here..."
+      ></textarea>
+
+      <button type="submit" id="submit">Submit</button>
+    </form>
+  </body>
+</html>
